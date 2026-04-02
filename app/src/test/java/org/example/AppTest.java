@@ -6,8 +6,8 @@ import org.junit.jupiter.api.Test;
 
 class AppTest {
 
-    @Test
-    void mainShouldRunWithoutExceptions() {
-        assertDoesNotThrow(() -> App.main(new String[0]));
-    }
+  @Test
+  void mainShouldRunWithoutExceptions() {
+    assertDoesNotThrow(() -> App.main(new String[0]));
+  }
 }
